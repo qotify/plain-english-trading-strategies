@@ -1,0 +1,8 @@
+{
+  "servers": {
+    "qotify": {
+      "type": "http",
+      "url": "https://qotify.io/api/public/mcp"
+    }
+  }
+}

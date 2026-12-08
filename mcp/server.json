@@ -1,0 +1,15 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.qotify/qotify-readonly",
+  "title": "Qotify (read-only)",
+  "description": "Read Qotify markets, strategy templates and prices. Read-only. Not investment advice.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.qotify.io/en?utm_source=github&utm_medium=listing",
+  "repository": {
+    "url": "https://github.com/qotify/plain-english-trading-strategies",
+    "source": "github"
+  },
+  "remotes": [
+    { "type": "streamable-http", "url": "https://qotify.io/api/public/mcp" }
+  ]
+}

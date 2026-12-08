@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "qotify": {
+      "url": "https://qotify.io/api/public/mcp"
+    }
+  }
+}
